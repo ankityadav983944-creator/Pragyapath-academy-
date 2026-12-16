@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="PragyanPath Academy — government exam preparation for SSC, UPSC, Railway, Banking, Police and state government exams.">
+<title>PragyanPath Academy | Government Exam Preparation</title>
+<style>
+:root{--navy:#102d50;--navy2:#173e68;--gold:#f5c451;--ink:#182536;--muted:#617086;--pale:#f3f7fb;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.6}
+a{text-decoration:none;color:inherit}.container{width:min(1120px,92%);margin:auto}
+header{background:var(--navy);color:white;position:sticky;top:0;z-index:10;box-shadow:0 3px 14px #071a2d33}
+.nav{display:flex;align-items:center;justify-content:space-between;min-height:76px;gap:20px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:800;letter-spacing:.5px}.brand-icon{display:grid;place-items:center;width:43px;height:43px;border-radius:12px;background:var(--gold);color:var(--navy);font-size:24px}
+.brand small{display:block;color:#d6e1ed;font-size:10px;letter-spacing:1.2px}
+nav{display:flex;gap:27px;align-items:center;font-size:14px;font-weight:700}nav a:hover{color:var(--gold)}
+.menu{display:none;background:transparent;color:white;border:1px solid #ffffff66;border-radius:8px;padding:8px 11px;font-size:20px}
+.hero{background:linear-gradient(115deg,#102d50 0%,#173e68 65%,#235783 100%);color:white;padding:86px 0 92px;overflow:hidden;position:relative}
+.hero:after{content:"";position:absolute;width:430px;height:430px;border:1px solid #ffffff22;border-radius:50%;right:-100px;top:-150px;box-shadow:0 0 0 45px #ffffff08,0 0 0 90px #ffffff06}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:50px;align-items:center;position:relative;z-index:1}
+.eyebrow{color:var(--gold);font-weight:800;letter-spacing:2px;text-transform:uppercase;font-size:12px}
+h1{font-size:clamp(36px,5vw,58px);line-height:1.12;margin:15px 0 18px;letter-spacing:-1.5px}
+.hero p{color:#e1eaf3;font-size:17px;max-width:610px;margin:0 0 27px}
+.actions{display:flex;gap:13px;flex-wrap:wrap}.btn{display:inline-block;padding:13px 21px;border-radius:8px;font-weight:800;font-size:14px;border:2px solid transparent;cursor:pointer}
+.btn-gold{background:var(--gold);color:var(--navy)}.btn-outline{border-color:#ffffff99;color:white}.btn:hover{transform:translateY(-2px)}
+.hero-card{background:#ffffff12;border:1px solid #ffffff35;border-radius:20px;padding:28px;backdrop-filter:blur(5px)}
+.hero-card h3{margin:0 0 18px;color:var(--gold);font-size:20px}.exam-list{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.exam{background:#ffffff12;border-radius:10px;padding:13px;font-weight:700;font-size:14px}.exam span{display:block;font-size:11px;color:#d4e0ed;font-weight:400}
+.stats{background:white;margin-top:-28px;position:relative;z-index:2;border-radius:14px;box-shadow:0 12px 35px #102d5014;display:grid;grid-template-columns:repeat(3,1fr);padding:23px}
+.stat{text-align:center;border-right:1px solid #e4eaf0}.stat:last-child{border:0}.stat strong{display:block;color:var(--navy);font-size:23px}.stat span{font-size:12px;color:var(--muted)}
+section{padding:78px 0}.section-head{text-align:center;max-width:680px;margin:0 auto 38px}.section-head .eyebrow{color:#a97909}.section-head h2{font-size:34px;line-height:1.2;color:var(--navy);margin:9px 0}.section-head p{color:var(--muted);margin:0}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}.about-panel{background:var(--pale);border-radius:18px;padding:32px;border-left:5px solid var(--gold)}
+.about-panel .big{font-size:48px}.about-panel h3{color:var(--navy);margin:5px 0}.about-copy h2{font-size:32px;line-height:1.2;color:var(--navy);margin:10px 0}.about-copy p{color:var(--muted)}
+.checks{padding:0;list-style:none}.checks li{margin:10px 0}.checks li:before{content:"✓";color:#b48212;font-weight:900;margin-right:10px}
+.services{background:var(--pale)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:19px}
+.card{background:white;border:1px solid #e7edf3;border-radius:15px;padding:24px;box-shadow:0 6px 20px #102d5008}
+.card-icon{width:48px;height:48px;display:grid;place-items:center;background:#fff5d9;border-radius:12px;font-size:23px}.card h3{color:var(--navy);margin:15px 0 7px}.card p{font-size:14px;color:var(--muted);margin:0}
+.cta{background:var(--navy);color:white;text-align:center;padding:55px 25px;border-radius:20px}.cta h2{font-size:31px;margin:0 0 8px}.cta p{color:#d5e1ed;margin:0 0 20px}
+.contact-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:35px}.contact-info{background:var(--navy);color:white;padding:30px;border-radius:16px}.contact-info h3{margin-top:0;color:var(--gold)}.contact-info p{color:#d5e1ed;font-size:14px}.contact-info a{color:white;text-decoration:underline}
+form{display:grid;gap:13px}.field{display:grid;gap:6px}.field label{font-size:13px;font-weight:700;color:var(--navy)}input,textarea,select{width:100%;padding:12px;border:1px solid #d8e1ea;border-radius:8px;font:inherit;background:white}textarea{min-height:110px;resize:vertical}.form-note{font-size:12px;color:var(--muted)}
+footer{background:#0a2039;color:#d5e1ed;padding:25px 0;text-align:center;font-size:13px}footer strong{color:var(--gold)}
+@media(max-width:760px){.menu{display:block}nav{display:none;position:absolute;left:0;right:0;top:76px;background:var(--navy);padding:18px 4%;flex-direction:column;align-items:flex-start;gap:15px}nav.open{display:flex}.hero{padding:60px 0}.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}.hero-card{max-width:500px}.cards{grid-template-columns:1fr 1fr}.stats{padding:17px 8px}.stat strong{font-size:19px}.stat span{font-size:10px}section{padding:58px 0}}
+@media(max-width:480px){.cards{grid-template-columns:1fr}.exam-list{gap:8px}.exam{padding:10px}.stats{grid-template-columns:1fr;gap:12px}.stat{border-right:0;border-bottom:1px solid #e4eaf0;padding-bottom:10px}.stat:last-child{border:0;padding:0}h1{font-size:39px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="container nav">
+  <a class="brand" href="#home"><span class="brand-icon">✦</span><span>PRAGYANPATH<small>GOVERNMENT EXAM PREPARATION</small></span></a>
+  <button class="menu" aria-label="Open menu" onclick="document.querySelector('nav').classList.toggle('open')">☰</button>
+  <nav>
+   <a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#contact">Contact</a>
+  </nav>
+ </div>
+</header>
+<main>
+<section class="hero" id="home">
+ <div class="container hero-grid">
+  <div>
+   <div class="eyebrow">Learn • Practice • Succeed</div>
+   <h1>ज्ञान से सफलता तक<br><span style="color:var(--gold)">Your Path to Success.</span></h1>
+   <p>Build a strong foundation for your government exam journey with structured learning, regular practice and focused guidance.</p>
+   <div class="actions"><a class="btn btn-gold" href="#services">Explore Courses</a><a class="btn btn-outline" href="#contact">Enquire Now</a></div>
+  </div>
+  <div class="hero-card">
+   <h3>Prepare for your dream career</h3>
+   <div class="exam-list">
+    <div class="exam">SSC <span>CGL • CHSL • MTS</span></div>
+    <div class="exam">UPSC <span>Civil Services</span></div>
+    <div class="exam">Railway <span>RRB exams</span></div>
+    <div class="exam">Banking <span>IBPS • SBI</span></div>
+    <div class="exam">Police <span>State & central</span></div>
+    <div class="exam">State Exams <span>UPSSSC & more</span></div>
+   </div>
+  </div>
+ </div>
+</section>
+<div class="container stats">
+ <div class="stat"><strong>Focused</strong><span>Exam-oriented learning</span></div>
+ <div class="stat"><strong>Regular</strong><span>Practice and revision</span></div>
+ <div class="stat"><strong>Guided</strong><span>Support throughout your journey</span></div>
+</div>
+<section id="about">
+ <div class="container about-grid">
+  <div class="about-panel"><div class="big">🎓</div><h3>Dream big. Prepare smart.</h3><p>Small, consistent steps can take you closer to your goal.</p></div>
+  <div class="about-copy"><div class="eyebrow">About PragyanPath</div><h2>A clear path towards your government exam goals.</h2><p>PragyanPath Academy is a learning-focused institute concept created to help aspirants prepare with clarity, discipline and confidence.</p><p>Our approach centres on understanding concepts, practising questions, revising regularly and staying informed about exam requirements.</p>
+   <ul class="checks"><li>Structured subject-wise preparation</li><li>Practice tests and performance review</li><li>Study guidance and doubt support</li></ul>
+  </div>
+ </div>
+</section>
+<section class="services" id="services">
+ <div class="container">
+  <div class="section-head"><div class="eyebrow">What we offer</div><h2>Services to support your preparation</h2><p>Choose the learning support that matches your exam goals.</p></div>
+  <div class="cards">
+   <article class="card"><div class="card-icon">📚</div><h3>Classroom & Online Learning</h3><p>Concept-focused lessons and flexible learning support for exam aspirants.</p></article>
+   <article class="card"><div class="card-icon">📝</div><h3>Mock Tests</h3><p>Practise exam-style questions, build speed and understand your progress.</p></article>
+   <article class="card"><div class="card-icon">📖</div><h3>Study Material</h3><p>Organised notes, topic-wise practice and revision resources.</p></article>
+   <article class="card"><div class="card-icon">🎯</div><h3>Exam Strategy</h3><p>Plan your preparation around syllabus, priorities and available study time.</p></article>
+   <article class="card"><div class="card-icon">🙋</div><h3>Doubt Support</h3><p>Get help understanding difficult topics and solving questions.</p></article>
+   <article class="card"><div class="card-icon">📊</div><h3>Progress Review</h3><p>Review practice performance and identify topics that need more attention.</p></article>
+  </div>
+ </div>
+</section>
+<section>
+ <div class="container"><div class="cta"><h2>Ready to work towards your goal?</h2><p>Connect with PragyanPath Academy to ask about courses and admissions.</p><a class="btn btn-gold" href="#contact">Contact the Academy</a></div></div>
+</section>
+<section id="contact">
+ <div class="container">
+  <div class="section-head"><div class="eyebrow">Get in touch</div><h2>Contact & Admission Enquiry</h2><p>Send an enquiry and the academy team can get back to you.</p></div>
+  <div class="contact-grid">
+   <div class="contact-info"><h3>PragyanPath Academy</h3><p><strong>Address</strong><br>Update with your institute address</p><p><strong>Phone / WhatsApp</strong><br>Update with your contact number</p><p><strong>Email</strong><br>Update with your email address</p><p>Replace these sample details with your real contact information before publishing.</p></div>
+   <form id="enquiryForm">
+    <div class="field"><label for="name">Your name</label><input id="name" name="name" required placeholder="Enter your name"></div>
+    <div class="field"><label for="phone">Phone number</label><input id="phone" name="phone" required type="tel" placeholder="Enter your phone number"></div>
+    <div class="field"><label for="exam">Exam you are preparing for</label><select id="exam" name="exam"><option>SSC</option><option>UPSC</option><option>Railway</option><option>Banking</option><option>Police</option><option>State government exams</option><option>Other</option></select></div>
+    <div class="field"><label for="message">Your message</label><textarea id="message" name="message" placeholder="Write your question"></textarea></div>
+    <button class="btn btn-gold" type="submit">Prepare Email Enquiry</button>
+    <div class="form-note">This demo form opens your email app. Set your academy email address in the code before using it.</div>
+   </form>
+  </div>
+ </div>
+</section>
+</main>
+<footer><div class="container">© <span id="year"></span> <strong>PRAGYANPATH ACADEMY</strong>. All rights reserved.</div></footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('enquiryForm').addEventListener('submit',function(e){
+ e.preventDefault();
+ const academyEmail='YOUR-EMAIL@example.com';
+ if(academyEmail==='YOUR-EMAIL@example.com'){alert('Please add your academy email address in the website code first.');return;}
+ const f=new FormData(this);
+ const body=[`Name: ${f.get('name')}`,`Phone: ${f.get('phone')}`,`Exam: ${f.get('exam')}`,`Message: ${f.get('message')}`].join('\n');
+ window.location.href=`mailto:${academyEmail}?subject=${encodeURIComponent('Admission enquiry - PragyanPath Academy')}&body=${encodeURIComponent(body)}`;
+});
+</script>
+</body>
+</html>
